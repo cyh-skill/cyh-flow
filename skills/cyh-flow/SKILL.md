@@ -1,6 +1,7 @@
 ---
 name: cyh-flow
 description: Software delivery workflows for PR review and feedback fixes, convergence, repository task pools, and final-state cleanup. Use only when explicitly invoked as cyh-flow with a selected mode.
+disable-model-invocation: true
 ---
 
 # cyh-flow
